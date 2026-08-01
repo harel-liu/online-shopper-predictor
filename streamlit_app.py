@@ -1,5 +1,5 @@
 ## ============================================================
-## Shopper Intent Dashboard — Streamlit application
+## Shopper Intent Dashboard - Streamlit application
 ## Mall-background dashboard: input form (left) | 3 stat cards + gauge + action (right)
 ## ============================================================
 import os
@@ -54,29 +54,29 @@ header[data-testid="stHeader"] { background:transparent; }
 h1,h2,h3,h4,p,label,span,.stMarkdown { color:#FFFFFF; }
 
 /* hero box */
-.hero { background:#111827; border-radius:24px; padding:48px 52px;
+.hero { background:#111827; border-radius:24px; padding:24px 30px;
         box-shadow:0 12px 34px rgba(20,18,48,.32); margin-bottom:26px; }
 .hero-title, [data-testid="stMarkdownContainer"] p.hero-title {
-  font-size:3.4rem !important; font-weight:800 !important; margin:0 !important; color:#FFFFFF !important; line-height:1.1 !important;
+  font-size:2rem !important; font-weight:800 !important; margin:0 !important; color:#FFFFFF !important; line-height:1.1 !important;
 }
 .hero-sub, [data-testid="stMarkdownContainer"] p.hero-sub {
-  font-size:1.6rem !important; color:#CBD5E1 !important; margin:.6rem 0 0 !important;
+  font-size:1.02rem !important; color:#CBD5E1 !important; margin:.6rem 0 0 !important;
 }
 
 /* LEFT input form -> solid white card, bigger text */
 [data-testid="stForm"] {
   background:#111827; border:none; border-radius:22px;
-  padding:26px 28px 18px; box-shadow:0 10px 30px rgba(20,18,48,.24);
+  padding:20px 22px 10px; box-shadow:0 10px 30px rgba(20,18,48,.24);
 }
-/* widget/box titles — larger than body text */
+/* widget/box titles - larger than body text */
 [data-testid="stForm"] label, .stSlider label, .stSelectbox label {
-  font-size:1.6rem !important; font-weight:800 !important; color:#FFFFFF !important;
+  font-size:1.02rem !important; font-weight:700 !important; color:#FFFFFF !important;
 }
-[data-testid="stForm"] label p { font-size:1.6rem !important; font-weight:800 !important; }
-[data-baseweb="select"] * { font-size:1.35rem !important; color:#0F172A; }
-[data-testid="stThumbValue"] { font-size:1.3rem !important; font-weight:800 !important; color:#FFFFFF !important; }
+[data-testid="stForm"] label p { font-size:1.02rem !important; font-weight:700 !important; }
+[data-baseweb="select"] * { font-size:.95rem !important; color:#0F172A; }
+[data-testid="stThumbValue"] { font-size:.85rem !important; font-weight:700 !important; color:#FFFFFF !important; }
 .panel-title, p.panel-title, [data-testid="stMarkdownContainer"] p.panel-title {
-  font-size:3.4rem !important; font-weight:800 !important; color:#FFFFFF !important;
+  font-size:1.45rem !important; font-weight:800 !important; color:#FFFFFF !important;
   line-height:1.1 !important; margin:0 0 16px !important;
 }
 
@@ -84,7 +84,7 @@ h1,h2,h3,h4,p,label,span,.stMarkdown { color:#FFFFFF; }
 .stButton>button, [data-testid="stFormSubmitButton"]>button {
   background:#F59E0B !important; color:#111827 !important; border:none !important;
   border-radius:14px !important; padding:.8rem 1.2rem !important;
-  font-size:1.5rem !important; font-weight:800 !important;
+  font-size:1.02rem !important; font-weight:800 !important;
   box-shadow:0 4px 14px rgba(245,158,11,.35) !important; transition:all .15s ease !important;
 }
 .stButton>button:hover, [data-testid="stFormSubmitButton"]>button:hover {
@@ -93,7 +93,7 @@ h1,h2,h3,h4,p,label,span,.stMarkdown { color:#FFFFFF; }
 }
 
 /* stat + panel cards */
-.card { background:#111827; border-radius:20px; padding:24px 26px;
+.card { background:#111827; border-radius:16px; padding:18px 20px;
         box-shadow:0 10px 30px rgba(0,0,0,.45); height:100%; }
 
 /* pop-ups / alerts -> solid, opaque, high-contrast (no transparency) */
@@ -101,22 +101,22 @@ h1,h2,h3,h4,p,label,span,.stMarkdown { color:#FFFFFF; }
   background:#FEE2E2 !important; border:2px solid #EF4444 !important; border-radius:14px !important;
   box-shadow:0 10px 28px rgba(15,23,42,.30) !important;
 }
-[data-testid="stAlert"] * { color:#7F1D1D !important; font-size:1.2rem !important; font-weight:700 !important; }
-.stat .ico { font-size:2.2rem; }
-.stat .label { font-size:1.35rem; font-weight:800; text-transform:uppercase; letter-spacing:.04em; color:#94A3B8; margin:.5rem 0 0; }
-.stat .value { font-size:2.9rem; font-weight:800; color:#FFFFFF; margin:.1rem 0 0; line-height:1.1; }
-.stat .sub   { font-size:1.1rem; color:#94A3B8; margin:.2rem 0 0; }
+[data-testid="stAlert"] * { color:#7F1D1D !important; font-size:.98rem !important; font-weight:700 !important; }
+.stat .ico { font-size:1.5rem; }
+.stat .label { font-size:.85rem; font-weight:800; text-transform:uppercase; letter-spacing:.04em; color:#94A3B8; margin:.5rem 0 0; }
+.stat .value { font-size:1.7rem; font-weight:800; color:#FFFFFF; margin:.1rem 0 0; line-height:1.1; }
+.stat .sub   { font-size:.8rem; color:#94A3B8; margin:.2rem 0 0; }
 
 /* action banner */
-.action { border-radius:18px; padding:26px 30px; font-size:1.5rem; font-weight:800; margin-top:4px; }
+.action { border-radius:14px; padding:16px 20px; font-size:1.02rem; font-weight:800; margin-top:4px; }
 .action.high { background:#FEF3C7; border:2px solid #F59E0B; color:#92400E; }
 .action.med  { background:#EDE9FE; border:2px solid #6D28D9; color:#4C1D95; }
 .action.low  { background:#F1F5F9; border:2px solid #94A3B8; color:#334155; }
 
 /* animated ring gauge */
 .gauge-wrap { display:flex; flex-direction:column; align-items:center; }
-.ring-box { position:relative; width:270px; height:270px; }
-.ring { width:270px; height:270px; transform:rotate(-90deg); }
+.ring-box { position:relative; width:180px; height:180px; }
+.ring { width:180px; height:180px; transform:rotate(-90deg); }
 .ring .track { fill:none; stroke:#334155; stroke-width:12; }
 .ring .prog  { fill:none; stroke-width:12; stroke-linecap:round;
                stroke-dasharray:326.73; stroke-dashoffset:326.73;
@@ -124,10 +124,10 @@ h1,h2,h3,h4,p,label,span,.stMarkdown { color:#FFFFFF; }
 @keyframes sweep { to { stroke-dashoffset:var(--off); } }
 .ring-center { position:absolute; inset:0; display:flex; flex-direction:column;
                align-items:center; justify-content:center; text-align:center; }
-.ring-center .pct { font-size:4.2rem; font-weight:800; color:#FFFFFF; line-height:1; }
-.ring-center .cap { font-size:1.2rem; color:#8A85A8; }
+.ring-center .pct { font-size:2.3rem; font-weight:800; color:#FFFFFF; line-height:1; }
+.ring-center .cap { font-size:.82rem; color:#8A85A8; }
 .badge { display:inline-block; padding:10px 28px; border-radius:999px; font-weight:800;
-         font-size:1.4rem; margin-top:16px; }
+         font-size:.95rem; margin-top:12px; }
 </style>
 """
 st.markdown(CSS.replace("__BG__", BG), unsafe_allow_html=True)
@@ -155,7 +155,7 @@ with left:
 
 with right:
     if submitted and exit_rate < bounce_rate:
-        st.error("Exit rate cannot be lower than bounce rate — please check your inputs.")
+        st.error("Exit rate cannot be lower than bounce rate - please check your inputs.")
         st.stop()
 
     if not submitted:
@@ -207,11 +207,11 @@ with right:
                     unsafe_allow_html=True)
     else:
         if p >= 0.50:
-            action_cls = "high"; action = "🔥 Trigger a free-shipping or discount prompt now — this session is likely to convert."
+            action_cls = "high"; action = "🔥 Trigger a free-shipping or discount prompt now - this session is likely to convert."
         elif p >= 0.35:
-            action_cls = "med";  action = "✨ Show a gentle nudge (limited-time offer) — the shopper is hesitating but reachable."
+            action_cls = "med";  action = "✨ Show a gentle nudge (limited-time offer) - the shopper is hesitating but reachable."
         else:
-            action_cls = "low";  action = "🅿️ Hold spend — optionally capture with an exit-intent email offer."
+            action_cls = "low";  action = "🅿️ Hold spend - optionally capture with an exit-intent email offer."
 
         off = 326.73 * (1 - pct / 100)   # stroke-dashoffset target for the ring
         gauge = f"""
@@ -233,4 +233,4 @@ with right:
         st.write("")
         st.markdown(f'<div class="action {action_cls}">Recommended action &nbsp;→&nbsp; {action}</div>',
                     unsafe_allow_html=True)
-        st.caption("Nudge threshold set to 0.35 — the recall-first operating point from model evaluation.")
+        st.caption("Nudge threshold set to 0.35 - the recall-first operating point from model evaluation.")
